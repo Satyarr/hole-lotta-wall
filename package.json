@@ -1,0 +1,19 @@
+{
+  "name": "hole-lotta-wall",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs --serve"
+  },
+  "devDependencies": {
+    "@mediapipe/tasks-vision": "0.10.21",
+    "esbuild": "^0.28.2",
+    "peerjs": "^1.5.4",
+    "qrcode-generator": "^2.0.4",
+    "three": "^0.188.0",
+    "@fontsource/titan-one": "^5.0.0",
+    "@fontsource/lexend": "^5.0.0"
+  }
+}
